@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4969","Failed login with invalid credentials (example #3)","","2026-12-24","failed","2026-12-24","","User Authentication","",""
+"","4961","Failed login with invalid credentials (example #1)","","2026-12-24","failed","2026-12-24","","User Authentication","",""
+"","8642","Successful login with valid credentials","","2026-12-24","failed","2026-12-24","","User Authentication","",""
+"","5152","Failed login with malformed email","","2026-12-24","failed","2026-12-24","","User Authentication","",""
+"","4942","Failed login with invalid credentials (example #2)","","2026-12-24","failed","2026-12-24","","User Authentication","",""
